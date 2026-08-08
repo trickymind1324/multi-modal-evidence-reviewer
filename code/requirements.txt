@@ -1,0 +1,6 @@
+# Core runtime dependencies for the evidence-review system.
+# Inference is served locally by Ollama (https://ollama.com) -- not a pip package.
+pydantic>=2.0
+requests>=2.25
+Pillow>=9.0
+pandas>=1.3
